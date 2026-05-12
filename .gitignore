@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+
+# Ignore local database/password config
+*.env
+
+# Optional: ignore raw data if files are too large
+# data/raw/
